@@ -1,0 +1,60 @@
+body{
+	background: grey;
+	text-align: center;
+	
+}
+
+table{
+	background: grey;
+	margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+}
+td{
+	color:Black;
+}
+
+input {
+  width: 250px;      
+  padding: 10px;       
+  margin: 8px 0;        
+  border: 0.5px solid ;
+  border-radius: 8px;  
+  font-size: 12px;
+}
+
+button{
+	padding: 8px;
+	border:0.5px solid;
+	border-radius:3px;
+}
+
+
+ul{
+  list-style-type: none;
+  overflow: hidden;
+  padding: 1em;
+  text-align: right;
+}
+
+
+li{
+  display:inline;
+  text-decoration: none;
+  font-size: 0.7em;
+  padding: 0.2em;
+  font-weight: bold;
+  
+  
+}
+
+
+
+li a{
+  text-decoration: none;
+  font-size: 1em;
+  padding: 0.2em;
+  font-weight: bold;
+  color:black;
+  
+}

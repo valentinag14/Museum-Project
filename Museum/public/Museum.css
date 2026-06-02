@@ -1,0 +1,36 @@
+body 
+{
+	background-color: Black;
+	text-align: center;
+	
+	 background-image: url("Login Background.jpg");
+	 background-size: cover;      
+	 background-repeat: no-repeat; 
+	 background-position: center;  
+}
+
+ 
+
+
+
+h1,h3
+{
+	color: white;
+	font-family:Comic Sans MS;
+	text-align: center;
+	
+}
+ 
+button
+{
+		background-color: transparent;
+		color:white;
+		border:0 ; 
+		float: right;
+			
+	
+}
+
+#btnback {
+	float: left;
+}
